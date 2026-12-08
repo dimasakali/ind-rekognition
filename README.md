@@ -81,7 +81,7 @@ flowchart LR
 
 ![Бакет](screenshots/01-bucket.png)
 
-![Теги бакета](screenshots/02-bucket-tags.png)
+
 
 **Роль `ind-rekog-role`** с политикой, разрешающей только нужные действия:
 
