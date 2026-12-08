@@ -83,9 +83,6 @@ flowchart LR
 
 
 
-**Роль `ind-rekog-role`** с политикой, разрешающей только нужные действия:
-
-![Роль](screenshots/03-role.png)
 
 **Вызов `DetectLabels` под ролью.** В `get-caller-identity` виден `assumed-role/ind-rekog-role`, в таблице метки с уверенностью выше 99% (Car, Wheel, Tire):
 
@@ -104,7 +101,6 @@ flowchart LR
 
 ### Порог уверенности
 
-![Порог](screenshots/06-thresholds.png)
 
 | `--min-confidence` | Меток | Что осталось |
 |---|---|---|
